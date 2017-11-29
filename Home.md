@@ -1,1 +1,1 @@
-Welcome to the Comic-san wiki!
+PORCO DIO DOBBIAMO LAVORARE
