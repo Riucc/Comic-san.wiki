@@ -18,12 +18,14 @@ I prodotti vengono registrati nell'entita Prodotto la quale tiene traccia di tut
 5. Disponibilita
 6. Condizione
 7. Saga
+
 I prodotti si distinguono in Volumi con gli attributi autore e edizione (a loro volta suddivisi in Manga con l'attributo numero, Fumetti con l'attributo numero o Altro) e Modellini con l'attributo dimensione.
 Ogni prodotto viene fornito dalla azienda che lo produce la quale poi potra' indirre degli sconti sui suoi prodotti. Gli attributi del fornitore sono:
 1. Codice
 2. Nome
 3. Mail
 4. Numero Telefonico
+
 I prodotti possono essere acquistati o prenotati dai Clienti i quali sono caratterizzati da:
 1. Codice Fiscale
 2. Nome
@@ -31,13 +33,16 @@ I prodotti possono essere acquistati o prenotati dai Clienti i quali sono caratt
 4. Mail
 5. Numero Telefonico
 6. Codice Tessera
-Ad ogni cliente corrisponde una Tessera. 
+
+Ad ogni cliente corrisponde una Tessera con gli attributi: 
 1. Codice
 2. Tipo
+
 Ogni Prodotto ha una serie da cui proviene (Manga,serie animata,serie tv, ecc.) distinta da:
 1. Codice
 2. Nome
 3. Tipo
+
 Nei volumi si vogliono distinguere inoltre i compositori che verranno rappresentati dall'entita Autore con i seguenti attributi:
 1. Codice
 2. Nome 
