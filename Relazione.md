@@ -10,17 +10,17 @@ Autore
 Serie
 
 Si vuole realizzare una base di dati per gestire una fumetteria
-I prodotti vengono registrati nell'entita Prodotto la quale tiene traccia di tutti i prodotti acquistabili all'interno della fumetteria.I prodotti possono essere presenti nel negozio oppure prenotabili e sono caratterizzati dai seguenti attributi:
+I prodotti vengono registrati nell'entità Prodotto la quale tiene traccia di tutti i prodotti acquistabili all'interno della fumetteria.I prodotti possono essere presenti nel negozio oppure prenotabili e sono caratterizzati dai seguenti attributi:
 1. Codice
 2. Fornitore
 3. Prezzo
 4. Serie
-5. Disponibilita
-6. Condizione
+5. Disponibilità
+6. Condizione //cosa sarebbe condizione ???
 7. Saga
 
 I prodotti si distinguono in Volumi con gli attributi autore e edizione (a loro volta suddivisi in Manga con l'attributo numero, Fumetti con l'attributo numero o Altro) e Modellini con l'attributo dimensione.
-Ogni prodotto viene fornito dalla azienda che lo produce la quale poi potra' indirre degli sconti sui suoi prodotti. Gli attributi del fornitore sono:
+Ogni prodotto viene fornito dall'azienda che lo produce la quale poi potrà indurre degli sconti sui suoi prodotti. Gli attributi del fornitore sono:
 1. Codice
 2. Nome
 3. Mail
@@ -28,11 +28,11 @@ Ogni prodotto viene fornito dalla azienda che lo produce la quale poi potra' ind
 
 I prodotti possono essere acquistati o prenotati dai Clienti i quali sono caratterizzati da:
 1. Codice Fiscale
-2. Nome
-3. Cognome
-4. Mail
-5. Numero Telefonico
-6. Codice Tessera
+2. Codice Tessera
+3. Nome
+4. Cognome
+5. Mail
+6. Numero Telefonico
 
 Ad ogni cliente corrisponde una Tessera con gli attributi: 
 1. Codice
@@ -47,4 +47,4 @@ Nei volumi si vogliono distinguere inoltre i compositori che verranno rappresent
 1. Codice
 2. Nome 
 3. Cognome
-4. Nazionalita
+4. Nazionalita // a che serve la nazionalità dell'autore ???
