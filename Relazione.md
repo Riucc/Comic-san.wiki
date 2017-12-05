@@ -16,15 +16,16 @@ I prodotti vengono registrati nell'entità Prodotto la quale tiene traccia di tu
 3. Prezzo
 4. Serie
 5. Disponibilità
-6. Condizione //cosa sarebbe condizione ???
+6. Condizione
 7. Saga
 
 I prodotti si distinguono in Volumi con gli attributi autore e edizione (a loro volta suddivisi in Manga con l'attributo numero, Fumetti con l'attributo numero o Altro) e Modellini con l'attributo dimensione.
-Ogni prodotto viene fornito dall'azienda che lo produce la quale poi potrà indurre degli sconti sui suoi prodotti. Gli attributi del fornitore sono:
+Ogni prodotto viene fornito dall'azienda che lo produce la quale poi potrà indurre degli sconti sui suoi prodotti. Gli attributi del Fornitore sono:
 1. Codice
 2. Nome
 3. Mail
 4. Numero Telefonico
+5. Indirizzo
 
 I prodotti possono essere acquistati o prenotati dai Clienti i quali sono caratterizzati da:
 1. Codice Fiscale
@@ -47,11 +48,4 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
 1. Codice
 2. Nome 
 3. Cognome
-4. Nazionalita // a che serve la nazionalità dell'autore ???
-
-I vari prodotti hanno un Fornitore che rappresenta la marca per i modellini e la casa editrice per i volumi.Tale entita' e' definita da:
-1. Codice
-2. Nome
-3. Email
-4. Numero Telefonico
-5. Indirizzo
+4. Nazionalita
