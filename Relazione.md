@@ -34,17 +34,24 @@ I prodotti possono essere acquistati o prenotati dai Clienti i quali sono caratt
 5. Mail
 6. Numero Telefonico
 
-Ad ogni cliente corrisponde una Tessera con gli attributi: 
+Ad ogni Cliente corrisponde una Tessera con gli attributi: 
 1. Codice
 2. Tipo
 
-Ogni Prodotto ha una serie da cui proviene (Manga,serie animata,serie tv, ecc.) distinta da:
+Ogni Prodotto ha una Serie da cui proviene (Manga,serie animata,serie tv, ecc.) distinta da:
 1. Codice
 2. Nome
 3. Tipo
 
-Nei volumi si vogliono distinguere inoltre i compositori che verranno rappresentati dall'entita Autore con i seguenti attributi:
+Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresentati dall'entita Autore con i seguenti attributi:
 1. Codice
 2. Nome 
 3. Cognome
 4. Nazionalita // a che serve la nazionalità dell'autore ???
+
+I vari prodotti hanno un Fornitore che rappresenta la marca per i modellini e la casa editrice per i volumi.Tale entita' e' definita da:
+1. Codice
+2. Nome
+3. Email
+4. Numero Telefonico
+5. Indirizzo
