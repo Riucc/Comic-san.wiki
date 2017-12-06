@@ -1,15 +1,11 @@
 1. Abstract:
 Il progetto Comic-san si propone di modellare una base di dati di una fumetteria.
 All’interno della fumetteria oltre ai fumetti o manga verranno venduti anche modellini e action figure appartenenti a varie serie. Si vuole registrare uno storico delle vendite dei vari prodotti comprati dai clienti. Qualsiasi prodotto puo’ essere prenotato da uno o piu clienti identificati da una tessera personale. Si vuole tenere conto anche della casa editrice(o marca) di ogni prodotto in modo da poter attuare sconti specifici su tale casa editrice.  
-2. Entita:
-Prodotto->modellino,volume->fumetto,manga,altro
-Persone->cliente
-Fornitore->Casa editrice/marca
-Tessera->base,intermedia,premium
-Autore
-Serie
 
-Si vuole realizzare una base di dati per gestire una fumetteria
+
+2. Analisi dei requisiti:
+
+Si vuole realizzare una base di dati per gestire una fumetteria.
 I prodotti vengono registrati nell'entità Prodotto la quale tiene traccia di tutti i prodotti acquistabili all'interno della fumetteria.I prodotti possono essere presenti nel negozio oppure prenotabili e sono caratterizzati dai seguenti attributi:
 1. Codice
 2. Fornitore
@@ -32,12 +28,14 @@ I prodotti possono essere acquistati o prenotati dai Clienti i quali sono caratt
 2. Codice Tessera
 3. Nome
 4. Cognome
-5. Mail
+5. Email
 6. Numero Telefonico
 
 Ad ogni Cliente corrisponde una Tessera con gli attributi: 
 1. Codice
+3. Codice Cliente
 2. Tipo
+
 
 Ogni Prodotto ha una Serie da cui proviene (Manga,serie animata,serie tv, ecc.) distinta da:
 1. Codice
@@ -49,3 +47,55 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
 2. Nome 
 3. Cognome
 4. Nazionalita
+
+3. Progettazzione concettuale
+  3.1. Lista delle classi
+
+   *Prodotti: lista di tutti i prodotti acquistabili nella fumetteria.
+     -Codice: string 
+     -Fornitore: string
+     -Prezzo: decimal
+     -Serie: string
+     -Disponibilità: int
+     -Condizione: string
+     -Saga: string
+
+     Sono definite le seguenti sottoclassi con una gerarchia parziale:
+      *Volumi:
+          -Autore: string
+          -Edizione: string
+      *Modellini:
+          -Dimensione: float
+      Per la classe Volumi sono definite le seguenti sottoclassi con una gerarchia totale:
+       *Manga:
+        -Numero: string
+       *Fumetto:
+        -Numero: string
+       *Altro
+    *Fornitore: informazioni sul fornitore con i vari recapiti.
+     -Codice: string
+     -Nome: string
+     -Email: string
+     -Numero Telefonico: string
+     -Indrizzo: string
+    *Clienti: contiene la lista di tutti i clienti con i vari dati anagrafici e recapiti.
+     -Codice Fiscale: string
+     -Codice Tessera: string
+     -Nome: string
+     -Cognome: string
+     -Email: string
+     -Numero Telefonico: string
+    *Tessera: contiene tutte le tessere che sono state create.
+     -Codice
+     -Tipo
+     -Codice cliente: string
+    *Serie: contiene tutte le informazioni riguardanti le serie di provenienza dei vari prodotti.
+     -Codice: string
+     -Nome: string
+     -Tipo: string
+    *Autore: lista degli autori con le informazioni su questi.
+     -Codice: string
+     -Nome: string
+     -Cognome: string
+     -Nazionalita: string
+
