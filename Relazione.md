@@ -49,6 +49,7 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
 4. Nazionalita
 
 3. Progettazzione concettuale
+
   3.1. Lista delle classi
 
    *Prodotti: lista di tutti i prodotti acquistabili nella fumetteria.
@@ -119,3 +120,7 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      -Cognome: string
      -Nazionalita: string
 
+ 3.2. Lista delle associazioni
+
+   
+  
