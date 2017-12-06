@@ -63,23 +63,28 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      Sono definite le seguenti sottoclassi con una gerarchia parziale:
 
       *Volumi:
+
           -Autore: string
           -Edizione: string
 
       *Modellini:
+
           -Dimensione: float
 
       Per la classe Volumi sono definite le seguenti sottoclassi con una gerarchia totale:
 
        *Manga:
+
         -Numero: string
 
        *Fumetto:
+
         -Numero: string
 
        *Altro
 
     *Fornitore: informazioni sul fornitore con i vari recapiti.
+
      -Codice: string
      -Nome: string
      -Email: string
@@ -87,6 +92,7 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      -Indrizzo: string
 
     *Clienti: contiene la lista di tutti i clienti con i vari dati anagrafici e recapiti.
+
      -Codice Fiscale: string
      -Codice Tessera: string
      -Nome: string
@@ -95,16 +101,19 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      -Numero Telefonico: string
 
     *Tessera: contiene tutte le tessere che sono state create.
+
      -Codice
      -Tipo
      -Codice cliente: string
 
     *Serie: contiene tutte le informazioni riguardanti le serie di provenienza dei vari prodotti.
+
      -Codice: string
      -Nome: string
      -Tipo: string
 
     *Autore: lista degli autori con le informazioni su questi.
+
      -Codice: string
      -Nome: string
      -Cognome: string
