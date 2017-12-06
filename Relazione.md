@@ -122,5 +122,20 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
 
  3.2. Lista delle associazioni
 
+    *Prodotto-Fornitore: Fornitura
+     -Ogni Fornitore produce uno o piu Prodotti.
+     -Ogni Prodotto viene fornito da un solo Fornitore
+
+    *Prodotto-Serie: Appartenenza
+     -Ogni Prodotto appartiene ad una ed una sola Serie
+     -Ogni Serie ha uno o piu Prodotti che le appartengono
+
+    *Volume-Autore: Scrittura
+     -Ogni Volume puo essere scritto da uno o piu Autori
+     -Ogni Autore puo aver scritto uno o piu Volumi
+
+    *Cliente-Tessera: Possesso
+     -Un Cliente puo avere o meno una Tessera
+     -Una Tessera appartiene ad uno ed un solo Cliente
    
   
