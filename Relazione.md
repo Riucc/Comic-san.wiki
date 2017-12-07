@@ -141,4 +141,6 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      -Un Cliente puo avere o meno una Tessera
      -Una Tessera appartiene ad uno ed un solo Cliente
      -Molteplicita(1,N)
+
+non manca vendita e prenotazione teoricamente ???
   
