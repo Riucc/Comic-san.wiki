@@ -142,5 +142,15 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      -Una Tessera appartiene ad uno ed un solo Cliente
      -Molteplicita(1,N)
 
+    *Cliente-Prodotto: Vendita
+     -Un Cliente puo' comprare uno o piu' Prodotti con diponibilita>0
+     -Un Prodotto puo' essere comprato da uno o piu' Clienti
+     -Molteplicita(N,N)
+
+    *Cliente-Prodotto: Prenotazione
+     -Un Cliente con attributo tessera diverso da null puo' prenotare uno o piu' Prodotti
+     -Un Prodotto con disponibilita=0 puo' essere prenotato da uno o piu' Clienti
+     -Molteplicita(N,N)
+
 non manca vendita e prenotazione teoricamente ???
   
