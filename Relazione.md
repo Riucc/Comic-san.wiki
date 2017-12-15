@@ -152,5 +152,4 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      -Un Prodotto con disponibilita=0 puo' essere prenotato da uno o piu' Clienti
      -Molteplicita(N,N)
 
-non manca vendita e prenotazione teoricamente ???
   
