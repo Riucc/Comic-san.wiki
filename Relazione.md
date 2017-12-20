@@ -152,4 +152,22 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
      -Un Prodotto con disponibilita=0 puo' essere prenotato da uno o piu' Clienti
      -Molteplicita(N,N)
 
+4. Ristrutturazione logica
+
+ 4.1. Eliminazione delle generalizzazioni
+
+  *Generalizzazione "Tessera"
+   Tutte le entita figlie vengono riunite nell'attributo 'tipo' di Tessera, il quale potra assumere i valori
+   "Base","Intermedia" o "Premium" per distinguere le varie tipologie di Tessera.
+
+  *Generalizzazione "Volume"
+    Tutte le entita figlie vengono riunite nell'attributo 'tipo' di Volume, il quale potra assumere i valori 
+    "Manga","Fumetto" o "Altro" per distinguere le varie tipologie di Volumi.
+
+  *Generalizzazione "Prodotto"
+    Creo un'entita per entrambe le entita figlie e instauro un relazione "Essere" con cardinalita (0,N) tra 
+    queste ultime e l'entita padre "Prodotto"
+   
+   
+  
   
