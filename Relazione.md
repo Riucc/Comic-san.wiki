@@ -53,6 +53,7 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
   3.1. Lista delle classi
 
    *Prodotti: lista di tutti i prodotti acquistabili nella fumetteria.
+
      -Codice: string 
      -Fornitore: string
      -Prezzo: decimal
