@@ -170,8 +170,7 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
 
   *Generalizzazione "Prodotto"
 
-    Creo un'entita per entrambe le entita figlie e instauro un relazione "Essere" con cardinalita (0,N) tra 
-    queste ultime e l'entita padre "Prodotto"
+     Le entità figlie vengono accorpate all'entità padre e gli attributi diventano opzionali.
    
    
   
