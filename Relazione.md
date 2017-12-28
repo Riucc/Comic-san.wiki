@@ -165,7 +165,8 @@ Nei Volumi si vogliono distinguere inoltre i compositori che verranno rappresent
   *Generalizzazione "Volume"
 
     Tutte le entita figlie vengono riunite nell'attributo 'tipo' di Volume, il quale potra assumere i valori 
-    "Manga","Fumetto" o "Altro" per distinguere le varie tipologie di Volumi.
+    "Manga","Fumetto" o "Altro" per distinguere le varie tipologie di Volumi.L'attributo "numero" viene accorpato in 
+     Volume e nel caso in cui sia necessario può essere null (ad esempio per i libri).
 
   *Generalizzazione "Prodotto"
 
